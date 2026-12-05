@@ -1,0 +1,6 @@
+{
+  "name": "O.J Games",
+  "description": "O.J Games — Unblocked arcade games portal and built-in unblocked web browser featuring curated HTML5 games stored in iframe JSON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
